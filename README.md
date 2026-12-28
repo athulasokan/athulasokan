@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Athul (@athulasokan) — Aspiring IT & Software Engineer" width="100%" />
+  <img src="./assets/banner.svg" alt="Athul Krishna Asokan (@athulasokan) — Aspiring IT & Software Engineer" width="100%" />
 
   <p>
     <strong>Location:</strong> <code>[City, Country]</code> &nbsp;·&nbsp;
