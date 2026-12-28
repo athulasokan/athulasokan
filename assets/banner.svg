@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Athul (@athulasokan) - Aspiring IT and Software Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09111E" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#162238" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <!-- Base container -->
+  <rect x="1" y="1" width="1198" height="278" rx="14" fill="url(#bg)" stroke="#1E293B" stroke-width="2" />
+  <rect x="2" y="2" width="1196" height="276" rx="13" fill="url(#grid)" />
+  <rect x="2" y="2" width="1196" height="276" rx="13" fill="url(#glow)" />
+
+  <!-- Architectural Git-branch motif on right -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+    <line x1="900" y1="88" x2="1120" y2="88" stroke="#1E293B" stroke-width="2.5" />
+    <line x1="900" y1="140" x2="1120" y2="140" stroke="#2563EB" stroke-width="2.5" />
+    <path d="M 940 140 C 968 140, 968 88, 996 88 L 1068 88 C 1094 88, 1094 140, 1120 140" stroke="#38BDF8" stroke-width="2.5" />
+    <path d="M 960 140 C 988 140, 988 192, 1018 192 L 1100 192" stroke="#1E293B" stroke-width="2" />
+
+    <!-- Nodes -->
+    <circle cx="900" cy="140" r="5" fill="#0F172A" stroke="#38BDF8" stroke-width="2.5" />
+    <circle cx="940" cy="140" r="5" fill="#0F172A" stroke="#38BDF8" stroke-width="2.5" />
+    <circle cx="996" cy="88" r="5" fill="#0F172A" stroke="#38BDF8" stroke-width="2.5" />
+    <circle cx="1068" cy="88" r="5" fill="#38BDF8" stroke="#0F172A" stroke-width="2" />
+    <circle cx="1120" cy="140" r="6" fill="#38BDF8" />
+    <circle cx="1018" cy="192" r="4" fill="#0F172A" stroke="#475569" stroke-width="2" />
+    <circle cx="1100" cy="192" r="4" fill="#0F172A" stroke="#475569" stroke-width="2" />
+  </g>
+
+  <!-- Left vertical accent bar -->
+  <rect x="48" y="54" width="4" height="172" rx="2" fill="url(#accent)" />
+
+  <!-- Text content -->
+  <text x="74" y="76" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3.2" fill="#38BDF8">
+    PORTFOLIO &amp; ENGINEERING WORKSPACE
+  </text>
+
+  <text x="74" y="132" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#F8FAFC">
+    Athul
+    <tspan dx="12" font-size="21" font-weight="500" fill="#94A3B8">@athulasokan</tspan>
+  </text>
+
+  <text x="74" y="170" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#CBD5E1">
+    Aspiring IT &amp; Software Engineer  ·  Systems, Automation &amp; Clean Workflows
+  </text>
+
+  <!-- Minimalist status pills -->
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#CBD5E1">
+    <rect x="74" y="196" width="144" height="30" rx="6" fill="#132035" stroke="#1E293B" stroke-width="1" />
+    <circle cx="92" cy="211" r="3.5" fill="#38BDF8" />
+    <text x="104" y="215">Verified Commits</text>
+
+    <rect x="230" y="196" width="146" height="30" rx="6" fill="#132035" stroke="#1E293B" stroke-width="1" />
+    <circle cx="248" cy="211" r="3.5" fill="#38BDF8" />
+    <text x="260" y="215">CI/CD Workflows</text>
+
+    <rect x="388" y="196" width="164" height="30" rx="6" fill="#132035" stroke="#1E293B" stroke-width="1" />
+    <circle cx="406" cy="211" r="3.5" fill="#38BDF8" />
+    <text x="418" y="215">Continuous Learning</text>
+  </g>
+
+  <!-- Subtle bottom-right signature -->
+  <text x="1148" y="242" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#64748B">
+    main · ssh-ed25519 · github.com/athulasokan
+  </text>
+</svg>
