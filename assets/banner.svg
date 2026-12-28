@@ -73,7 +73,7 @@
   </g>
 
   <!-- Subtle bottom-right signature -->
-  <text x="1148" y="242" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#64748B">
+  <text x="1148" y="242" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#94A3B8">
     main · ssh-ed25519 · github.com/athulasokan
   </text>
 </svg>

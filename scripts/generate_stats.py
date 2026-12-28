@@ -187,10 +187,10 @@ def build_svg(user: dict) -> str:
     <line x1="462" y1="158" x2="832" y2="158" stroke="#1E293B" stroke-width="1" />
     {"".join(bars_svg)}
 
-    <text x="472" y="182" font-size="11" fill="#64748B">{escape(start_label)}</text>
-    <text x="647" y="182" text-anchor="middle" font-size="11" fill="#64748B">Daily Contributions</text>
-    <text x="826" y="182" text-anchor="end" font-size="11" fill="#64748B">{escape(end_label)}</text>
-    <text x="832" y="202" text-anchor="end" font-size="10.5" fill="#475569">Synced via GitHub Actions · {escape(updated_utc)} UTC</text>
+    <text x="472" y="182" font-size="11" fill="#94A3B8">{escape(start_label)}</text>
+    <text x="647" y="182" text-anchor="middle" font-size="11" fill="#94A3B8">Daily Contributions</text>
+    <text x="826" y="182" text-anchor="end" font-size="11" fill="#94A3B8">{escape(end_label)}</text>
+    <text x="832" y="202" text-anchor="end" font-size="10.5" fill="#64748B">Synced via GitHub Actions · {escape(updated_utc)} UTC</text>
   </g>
 </svg>
 """

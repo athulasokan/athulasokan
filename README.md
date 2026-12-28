@@ -9,7 +9,7 @@
 
   <p>
     <a href="https://github.com/athulasokan">
-      <img src="https://img.shields.io/badge/GitHub-athulasokan-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub Profile" />
+      <img src="https://img.shields.io/badge/GitHub-athulasokan-1E293B?style=for-the-badge&labelColor=0F172A&logo=github&logoColor=38BDF8" alt="GitHub Profile" />
     </a>
   </p>
 </div>
