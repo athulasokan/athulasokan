@@ -24,14 +24,12 @@ I'm interested in **Network Engineering** and **Cybersecurity**. Right now I'm f
 
 ## Education
 
-| | |
-| :--- | :--- |
-| **Degree** | B.Tech in Computer Science and Engineering |
-| **College** | Adi Shankara Institute of Engineering and Technology |
-| **University** | APJ Abdul Kalam Technological University (KTU) |
-| **Location** | Angamaly, Kerala, India |
-| **Coursework** | Operating Systems, Data Structures and Algorithms |
-| **Certifications** | None yet |
+- **Degree:** B.Tech in Computer Science and Engineering
+- **College:** Adi Shankara Institute of Engineering and Technology
+- **University:** APJ Abdul Kalam Technological University (KTU)
+- **Location:** Angamaly, Kerala, India
+- **Coursework:** Operating Systems, Data Structures and Algorithms
+- **Certifications:** None yet
 
 ---
 
