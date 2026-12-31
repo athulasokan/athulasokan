@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Athul Krishna Asokan (@athulasokan) — Network Engineering & Cybersecurity" width="100%" />
+  <img src="./assets/banner.svg" alt="Athul Krishna Asokan (@athulasokan)" width="100%" />
 
   <p>
-    Angamaly, Kerala, India · B.Tech in Computer Science &amp; Engineering · Open to Internships &amp; Entry-Level Network Engineering Roles
+    Angamaly, Kerala, India · B.Tech in Computer Science and Engineering · Open to Internships &amp; Entry-Level Roles
   </p>
 
   <p>
@@ -16,15 +16,15 @@
 
 ## About Me
 
-I am Athul Krishna Asokan, a B.Tech Computer Science and Engineering student at Adi Shankara Institute of Engineering and Technology (APJ Abdul Kalam Technological University — KTU) in Angamaly, Kerala, India.
+Hi, I'm Athul Krishna Asokan, a B.Tech Computer Science and Engineering student at Adi Shankara Institute of Engineering and Technology (KTU) in Angamaly, Kerala.
 
-My main areas of interest are **Network Engineering** and **Cybersecurity**. Right now I am building my computer science fundamentals through coursework in Operating Systems and Data Structures and Algorithms while practicing clean Git and GitHub workflows in preparation for hands-on networking and security projects.
+I'm interested in **Network Engineering** and **Cybersecurity**. Right now I'm focusing on core college subjects like Operating Systems and Data Structures and Algorithms while learning Git and GitHub before moving into hands-on networking and security labs.
 
 ---
 
 ## Education
 
-| Field | Details |
+| | |
 | :--- | :--- |
 | **Degree** | B.Tech in Computer Science and Engineering |
 | **College** | Adi Shankara Institute of Engineering and Technology |
@@ -37,17 +37,17 @@ My main areas of interest are **Network Engineering** and **Cybersecurity**. Rig
 
 ## Interests & Tools
 
-- **Areas of Interest:** Network Engineering, Cybersecurity fundamentals, Operating Systems, Data Structures and Algorithms
-- **Tools Used:** Git, GitHub, GitHub CLI (`gh`), GitHub Actions, Python, Visual Studio Code
+- **Interests:** Network Engineering, Cybersecurity, Operating Systems, Data Structures and Algorithms
+- **Tools I Use:** Git, GitHub, GitHub CLI (`gh`), GitHub Actions, Python, VS Code
 
 ---
 
 ## Repositories
 
-- **[`it-pro-starter`](https://github.com/athulasokan/it-pro-starter)** — Project and lab workspace template with standardized Git/PR guidelines, a Python repository hygiene and relative-link checker (`scripts/check_repo.py`), unit tests, and GitHub Actions CI.
-- **[`athulasokan`](https://github.com/athulasokan/athulasokan)** — Profile README and custom SVG network schematic banner (`assets/banner.svg`).
+- **[`project-starter`](https://github.com/athulasokan/project-starter)** — A starter template I use to organize new coursework and coding projects, with a Python link/file checker (`scripts/check_repo.py`), unit tests, and GitHub Actions CI.
+- **[`athulasokan`](https://github.com/athulasokan/athulasokan)** — My GitHub profile repository.
 
-I am currently early in my degree and plan to publish upcoming networking labs, security exercises, and coursework repositories here as I build them.
+I'm still early in my degree and plan to upload my coursework code and beginner networking projects here as I learn and build them.
 
 ---
 

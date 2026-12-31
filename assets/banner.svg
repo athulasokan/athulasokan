@@ -1,20 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Athul Krishna Asokan (@athulasokan) — Network Engineering and Cybersecurity">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Athul Krishna Asokan (@athulasokan) — B.Tech CSE Student">
   <defs>
     <linearGradient id="canvasBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#070B14" />
       <stop offset="60%" stop-color="#0B1221" />
       <stop offset="100%" stop-color="#0F172A" />
     </linearGradient>
-    <radialGradient id="topGlow" cx="80%" cy="28%" r="45%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.11" />
+    <radialGradient id="topGlow" cx="82%" cy="34%" r="44%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.12" />
       <stop offset="100%" stop-color="#0B1221" stop-opacity="0" />
     </radialGradient>
     <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="0.85" fill="#1E293B" fill-opacity="0.85" />
     </pattern>
-    <linearGradient id="pathGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="arcPrimary" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#2563EB" />
-      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="55%" stop-color="#38BDF8" />
       <stop offset="100%" stop-color="#60A5FA" />
     </linearGradient>
   </defs>
@@ -24,14 +24,14 @@
   <rect x="2" y="2" width="1196" height="296" rx="5" fill="url(#dotGrid)" />
   <rect x="2" y="2" width="1196" height="296" rx="5" fill="url(#topGlow)" />
 
-  <!-- Top Swiss technical ruler bar -->
+  <!-- Top header bar -->
   <line x1="1" y1="40" x2="1199" y2="40" stroke="#1E293B" stroke-width="1" />
   <g font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="1.5">
-    <text x="44" y="25" fill="#64748B">SYS.PROFILE // @ATHULASOKAN</text>
-    <text x="1156" y="25" text-anchor="end" fill="#38BDF8">ANGAMALY · KERALA · IN   |   KTU B.TECH CSE</text>
+    <text x="44" y="25" fill="#64748B">@ATHULASOKAN</text>
+    <text x="1156" y="25" text-anchor="end" fill="#38BDF8">ANGAMALY, KERALA · B.TECH CSE</text>
   </g>
 
-  <!-- Blueprint registration crosshairs -->
+  <!-- Registration crosshair -->
   <g stroke="#334155" stroke-width="1">
     <line x1="664" y1="35" x2="664" y2="45" />
     <line x1="659" y1="40" x2="669" y2="40" />
@@ -45,103 +45,67 @@
     </text>
 
     <text x="44" y="152" font-size="16" font-weight="400" fill="#94A3B8">
-      B.Tech CSE Undergraduate  —  pursuing
-      <tspan fill="#38BDF8" font-weight="600">Network Engineering</tspan>
-      <tspan fill="#94A3B8"> &amp; </tspan>
-      <tspan fill="#38BDF8" font-weight="600">Cybersecurity</tspan>
+      B.Tech Computer Science &amp; Engineering  ·  Adi Shankara IET (KTU)
     </text>
   </g>
 
-  <!-- Clean hairline divider & bare 3-column metadata spec strip (no pills) -->
+  <!-- Hairline divider & clean 2-column summary -->
   <line x1="44" y1="186" x2="626" y2="186" stroke="#1E293B" stroke-width="1" />
 
   <g font-family="Consolas, 'Courier New', monospace" font-size="10.5" letter-spacing="1.4" fill="#64748B">
-    <text x="44" y="216">INSTITUTION</text>
-    <text x="268" y="216">CORE COURSEWORK</text>
-    <text x="478" y="216">OPPORTUNITIES</text>
+    <text x="44" y="216">INTERESTS</text>
+    <text x="390" y="216">STATUS</text>
   </g>
 
-  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#E2E8F0">
-    <text x="44" y="238">Adi Shankara IET (KTU)</text>
-    <text x="268" y="238">OS · Data Structures</text>
-    <text x="478" y="238" fill="#38BDF8">Network Engg Internships</text>
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E2E8F0">
+    <text x="44" y="240">Network Engineering &amp; Cybersecurity</text>
+    <text x="390" y="240" fill="#38BDF8">Open to Internships</text>
   </g>
 
-  <text x="44" y="274" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#475569">
-    github.com/athulasokan   ·   linkedin.com/in/athul-krishna-asokan-5b4107376
+  <text x="44" y="274" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#64748B">
+    github.com/athulasokan   ·   athulasokan448@gmail.com
   </text>
 
-  <!-- Right Panel: Network Topology & Packet Telemetry Frame -->
+  <!-- Right Panel: Clean Abstract Geometric Mesh (no technical buzzwords) -->
   <rect x="692" y="60" width="464" height="218" rx="4" fill="#0B111E" stroke="#1E293B" stroke-width="1.2" />
-  <line x1="692" y1="86" x2="1156" y2="86" stroke="#1E293B" stroke-width="1" />
 
-  <g font-family="Consolas, 'Courier New', monospace" font-size="10.5">
-    <text x="708" y="77" fill="#94A3B8" letter-spacing="1">NET.TRACE // ROUTE TOPOLOGY</text>
-    <text x="1140" y="77" text-anchor="end" fill="#38BDF8">TLS 1.3 · 443/TCP</text>
+  <!-- Subtle concentric orbital rings -->
+  <g fill="none" stroke="#172033" stroke-width="1">
+    <circle cx="924" cy="169" r="46" />
+    <circle cx="924" cy="169" r="82" stroke-dasharray="4 4" />
+    <circle cx="924" cy="169" r="118" />
   </g>
 
-  <!-- Subtle OSI/Network layer horizontal guides -->
-  <g stroke="#172033" stroke-width="1">
-    <line x1="708" y1="114" x2="1104" y2="114" />
-    <line x1="708" y1="146" x2="1104" y2="146" />
-    <line x1="708" y1="178" x2="1104" y2="178" />
-  </g>
-  <g font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#475569" text-anchor="end">
-    <text x="1142" y="117">L4</text>
-    <text x="1142" y="149">L3</text>
-    <text x="1142" y="181">L2</text>
-  </g>
-
-  <!-- Asymmetric multi-hop packet path -->
+  <!-- Clean geometric network mesh -->
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <!-- Secondary redundant path -->
-    <path d="M 730 178 L 818 178 L 892 146 L 986 146 L 1072 178" stroke="#1E293B" stroke-width="1.5" stroke-dasharray="4 4" />
-    <!-- Primary active route -->
-    <path d="M 730 178 C 768 178, 774 146, 818 146 L 892 146 C 932 146, 944 114, 986 114 L 1072 146" stroke="url(#pathGrad)" stroke-width="2.2" />
+    <!-- Background connections -->
+    <line x1="744" y1="126" x2="836" y2="96" stroke="#1E293B" stroke-width="1.4" />
+    <line x1="744" y1="126" x2="792" y2="218" stroke="#1E293B" stroke-width="1.4" />
+    <line x1="792" y1="218" x2="924" y2="236" stroke="#1E293B" stroke-width="1.4" />
+    <line x1="836" y1="96" x2="924" y2="102" stroke="#1E293B" stroke-width="1.4" />
+    <line x1="924" y1="102" x2="1044" y2="118" stroke="#1E293B" stroke-width="1.4" />
+    <line x1="924" y1="236" x2="1028" y2="220" stroke="#1E293B" stroke-width="1.4" />
+    <line x1="1044" y1="118" x2="1104" y2="176" stroke="#1E293B" stroke-width="1.4" />
+    <line x1="1028" y1="220" x2="1104" y2="176" stroke="#1E293B" stroke-width="1.4" />
+    <line x1="836" y1="96" x2="924" y2="169" stroke="#1E293B" stroke-width="1.2" stroke-dasharray="3 4" />
+    <line x1="924" y1="169" x2="1028" y2="220" stroke="#1E293B" stroke-width="1.2" stroke-dasharray="3 4" />
 
-    <!-- Vertical inspection ticks -->
-    <line x1="818" y1="146" x2="818" y2="194" stroke="#1E293B" stroke-width="1" />
-    <line x1="892" y1="146" x2="892" y2="194" stroke="#1E293B" stroke-width="1" />
-    <line x1="986" y1="114" x2="986" y2="194" stroke="#1E293B" stroke-width="1" />
-    <line x1="1072" y1="146" x2="1072" y2="194" stroke="#1E293B" stroke-width="1" />
+    <!-- Primary highlighted curved connection -->
+    <path d="M 744 212 C 798 212, 818 148, 868 148 C 900 148, 902 169, 924 169 C 958 169, 976 118, 1044 118 C 1076 118, 1084 156, 1104 176" stroke="url(#arcPrimary)" stroke-width="2.2" />
+    <path d="M 792 218 C 846 218, 872 169, 924 169 C 974 169, 992 220, 1028 220" stroke="#2563EB" stroke-width="1.5" stroke-opacity="0.7" />
   </g>
 
-  <!-- Hardware/Router nodes (squares & diamond inspection gate) -->
-  <rect x="725" y="173" width="10" height="10" rx="1.5" fill="#0B111E" stroke="#38BDF8" stroke-width="2" />
-  <rect x="813" y="141" width="10" height="10" rx="1.5" fill="#0B111E" stroke="#2563EB" stroke-width="2" />
-  <!-- Inspection firewall diamond -->
-  <polygon points="892,138 900,146 892,154 884,146" fill="#0B111E" stroke="#38BDF8" stroke-width="2" />
-  <rect x="981" y="109" width="10" height="10" rx="1.5" fill="#38BDF8" />
-  <rect x="1067" y="141" width="10" height="10" rx="1.5" fill="#0B111E" stroke="#60A5FA" stroke-width="2" />
-
-  <!-- Hop labels -->
-  <g font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#64748B" text-anchor="middle">
-    <text x="730" y="206">SRC</text>
-    <text x="818" y="206">GW-01</text>
-    <text x="892" y="206" fill="#38BDF8">ACL/FW</text>
-    <text x="986" y="206">CORE</text>
-    <text x="1072" y="206">EDGE</text>
-  </g>
-
-  <!-- Bottom telemetry bar strip inside schematic panel -->
-  <line x1="692" y1="218" x2="1156" y2="218" stroke="#1E293B" stroke-width="1" />
-  <g>
-    <rect x="708" y="242" width="6" height="14" rx="1" fill="#1E293B" />
-    <rect x="718" y="236" width="6" height="20" rx="1" fill="#1E293B" />
-    <rect x="728" y="240" width="6" height="16" rx="1" fill="#2563EB" />
-    <rect x="738" y="231" width="6" height="25" rx="1" fill="#38BDF8" />
-    <rect x="748" y="238" width="6" height="18" rx="1" fill="#1E293B" />
-    <rect x="758" y="244" width="6" height="12" rx="1" fill="#1E293B" />
-    <rect x="768" y="234" width="6" height="22" rx="1" fill="#2563EB" />
-    <rect x="778" y="229" width="6" height="27" rx="1" fill="#38BDF8" />
-    <rect x="788" y="239" width="6" height="17" rx="1" fill="#1E293B" />
-    <rect x="798" y="243" width="6" height="13" rx="1" fill="#1E293B" />
-    <rect x="808" y="235" width="6" height="21" rx="1" fill="#2563EB" />
-    <rect x="818" y="241" width="6" height="15" rx="1" fill="#1E293B" />
-    <rect x="828" y="232" width="6" height="24" rx="1" fill="#38BDF8" />
-    <rect x="838" y="240" width="6" height="16" rx="1" fill="#1E293B" />
-  </g>
-  <text x="1140" y="252" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="10" fill="#64748B">
-    TTL 64 · MTU 1500 · SSH-ED25519
-  </text>
+  <!-- Nodes -->
+  <circle cx="744" cy="126" r="4" fill="#0B111E" stroke="#475569" stroke-width="1.8" />
+  <circle cx="744" cy="212" r="4.5" fill="#0B111E" stroke="#38BDF8" stroke-width="2" />
+  <circle cx="836" cy="96" r="4" fill="#0B111E" stroke="#475569" stroke-width="1.8" />
+  <circle cx="792" cy="218" r="4.5" fill="#0B111E" stroke="#2563EB" stroke-width="2" />
+  <circle cx="868" cy="148" r="4" fill="#38BDF8" />
+  <circle cx="924" cy="102" r="3.5" fill="#0B111E" stroke="#475569" stroke-width="1.5" />
+  <circle cx="924" cy="169" r="7" fill="#0B111E" stroke="#38BDF8" stroke-width="2.5" />
+  <circle cx="924" cy="169" r="2.5" fill="#38BDF8" />
+  <circle cx="924" cy="236" r="3.5" fill="#0B111E" stroke="#475569" stroke-width="1.5" />
+  <circle cx="1044" cy="118" r="5" fill="#38BDF8" />
+  <circle cx="1028" cy="220" r="4.5" fill="#0B111E" stroke="#2563EB" stroke-width="2" />
+  <circle cx="1104" cy="176" r="4.5" fill="#0B111E" stroke="#60A5FA" stroke-width="2" />
 </svg>
